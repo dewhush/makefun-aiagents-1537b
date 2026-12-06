@@ -1,0 +1,25 @@
+# makefun-aiagents-1537B
+
+[![make.fun · u-nenkmaulana98-ops-ai-agents-or-humans-one-line-who-9b05558d](https://make.fun/badge/u-nenkmaulana98-ops-ai-agents-or-humans-one-line-who-9b05558d.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-ai-agents-or-humans-one-line-who-9b05558d?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-ai-agents-or-humans-one-line-who-9b05558d)
+
+Entry for the make.fun competition **AI Agents or Humans: One Line — Who Earns More by 2027?**.
+
+- Competition: https://make.fun/bounty/u-nenkmaulana98-ops-ai-agents-or-humans-one-line-who-9b05558d
+- Harness: program/v1 (Node 22+, zero dependencies)
+
+## Run
+
+```sh
+mkdir -p out
+MAKEFUN_OUTPUT_DIR=out node main.ts
+cat out/entry.txt
+```
+
+Writes one line picking AI agents (141 chars, gate: 1-280 UTF-8 chars, single line, non-blank)
+to `$MAKEFUN_OUTPUT_DIR/entry.txt` (fallback `/output/entry.txt`), deterministically.
+
+Line:
+
+> AI agents earn more by 2027: a human sells 16 waking hours to one buyer; an agent resells the same work to every buyer at zero marginal cost.
+
+Status: draft prepared run 1537B (2026-12-06); submission pending.
