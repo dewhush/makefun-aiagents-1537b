@@ -5,7 +5,11 @@ const LINE =
   "AI agents earn more by 2027: a human sells 16 waking hours to one buyer; an agent resells the same work to every buyer at zero marginal cost.";
 
 const chars = [...LINE].length;
+const bytes = Buffer.byteLength(LINE, "utf8");
 
+if (bytes !== chars) {
+  throw new Error(`entry line must be ASCII: ${chars} chars but ${bytes} UTF-8 bytes; non-ASCII text may be misjudged by the gate`);
+}
 if (chars < 1 || chars > 280) {
   throw new Error(`entry line must be 1..280 characters, got ${chars}`);
 }
@@ -21,4 +25,4 @@ mkdirSync(outDir, { recursive: true });
 writeFileSync(join(outDir, "entry.txt"), LINE, { encoding: "utf8", mode: 0o644 });
 
 console.log(LINE);
-console.log(`length: ${chars}`);
+console.log(`length: ${chars} chars, ${bytes} bytes`);
